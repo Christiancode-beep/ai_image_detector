@@ -4,155 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cddd7a46-db8f-49bc-ab4e-9dddc0d187d5" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/ data/test/fake/696_20241130165154_A_close-up_shot_of_a_child_genderqueer_person_of_C.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/test/fake/697_20241130165206_A_close-up_shot_of_a_teenager_female_person_of_Mix.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/test/fake/699_20241130165228_A_close-up_shot_of_a_young_adult_male_person_of_Ca.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/test/real/child-1387.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/test/real/face_62.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/test/real/face_77.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/379_20241130152621_A_close-up_shot_of_a_teenager_female_person_of_Afr.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/383_20241130152730_A_close-up_shot_of_a_teenager_female_person_of_Nat.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/393_20241130153014_A_close-up_shot_of_a_young_adult_genderqueer_perso.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/394_20241130153029_A_close-up_shot_of_a_child_male_person_of_African_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/747_20241130170430_A_close-up_shot_of_a_elderly_genderqueer_person_of.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/748_20241130170443_A_close-up_shot_of_a_middle-aged_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/749_20241130170459_A_close-up_shot_of_a_young_adult_male_person_of_Hi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/750_20241130170508_A_close-up_shot_of_a_young_adult_non-binary_person.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/751_20241130170519_A_close-up_shot_of_a_elderly_female_person_of_Midd.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/752_20241130170532_A_close-up_shot_of_a_teenager_male_person_of_Middl.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/753_20241130170547_A_close-up_shot_of_a_young_adult_non-binary_person.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/754_20241130170600_A_close-up_shot_of_a_child_non-binary_person_of_Ca.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/755_20241130170616_A_close-up_shot_of_a_elderly_male_person_of_Caucas.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/756_20241130170638_A_close-up_shot_of_a_elderly_male_person_of_Hispan.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/757_20241130170703_A_close-up_shot_of_a_middle-aged_male_person_of_Mi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/758_20241130170720_A_close-up_shot_of_a_young_adult_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/759_20241130170735_A_close-up_shot_of_a_child_non-binary_person_of_As.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/760_20241130170751_A_close-up_shot_of_a_young_adult_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/761_20241130170808_A_close-up_shot_of_a_child_male_person_of_Mixed_ra.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/762_20241130170826_A_close-up_shot_of_a_young_adult_male_person_of_Ca.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/763_20241130170843_A_close-up_shot_of_a_child_genderqueer_person_of_M.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/764_20241130170858_A_close-up_shot_of_a_middle-aged_male_person_of_As.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/765_20241130170913_A_close-up_shot_of_a_elderly_genderqueer_person_of.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/766_20241130170930_A_close-up_shot_of_a_child_female_person_of_Native.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/767_20241130170945_A_close-up_shot_of_a_teenager_female_person_of_Mix.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/768_20241130171015_A_close-up_shot_of_a_teenager_genderqueer_person_o.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/769_20241130171025_A_close-up_shot_of_a_middle-aged_genderqueer_perso.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/770_20241130171043_A_close-up_shot_of_a_teenager_male_person_of_Nativ.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/771_20241130171058_A_close-up_shot_of_a_young_adult_male_person_of_Hi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/772_20241130171108_A_close-up_shot_of_a_middle-aged_non-binary_person.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/773_20241130171122_A_close-up_shot_of_a_elderly_male_person_of_Pacifi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/774_20241130171132_A_close-up_shot_of_a_young_adult_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/775_20241130171141_A_close-up_shot_of_a_teenager_genderqueer_person_o.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/fake/776_20241130171153_A_close-up_shot_of_a_teenager_female_person_of_His.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/child-2162.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/child-2163.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/child-2164.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/child-2165.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/child-2166.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/child-2167.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/child-2168.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_0.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_10.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_11.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_12.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_13.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_14.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_15.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_16.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_17.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_18.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_19.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_20.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_21.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_22.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ data/train/real/face_9.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/ai_image_detector.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/test/fake/697_20241130165206_A_close-up_shot_of_a_teenager_female_person_of_Mix.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/test/real/face_77.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/379_20241130152621_A_close-up_shot_of_a_teenager_female_person_of_Afr.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/383_20241130152730_A_close-up_shot_of_a_teenager_female_person_of_Nat.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/393_20241130153014_A_close-up_shot_of_a_young_adult_genderqueer_perso.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/394_20241130153029_A_close-up_shot_of_a_child_male_person_of_African_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/747_20241130170430_A_close-up_shot_of_a_elderly_genderqueer_person_of.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/748_20241130170443_A_close-up_shot_of_a_middle-aged_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/749_20241130170459_A_close-up_shot_of_a_young_adult_male_person_of_Hi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/750_20241130170508_A_close-up_shot_of_a_young_adult_non-binary_person.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/751_20241130170519_A_close-up_shot_of_a_elderly_female_person_of_Midd.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/752_20241130170532_A_close-up_shot_of_a_teenager_male_person_of_Middl.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/753_20241130170547_A_close-up_shot_of_a_young_adult_non-binary_person.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/754_20241130170600_A_close-up_shot_of_a_child_non-binary_person_of_Ca.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/755_20241130170616_A_close-up_shot_of_a_elderly_male_person_of_Caucas.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/756_20241130170638_A_close-up_shot_of_a_elderly_male_person_of_Hispan.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/757_20241130170703_A_close-up_shot_of_a_middle-aged_male_person_of_Mi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/758_20241130170720_A_close-up_shot_of_a_young_adult_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/759_20241130170735_A_close-up_shot_of_a_child_non-binary_person_of_As.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/760_20241130170751_A_close-up_shot_of_a_young_adult_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/761_20241130170808_A_close-up_shot_of_a_child_male_person_of_Mixed_ra.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/762_20241130170826_A_close-up_shot_of_a_young_adult_male_person_of_Ca.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/763_20241130170843_A_close-up_shot_of_a_child_genderqueer_person_of_M.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/764_20241130170858_A_close-up_shot_of_a_middle-aged_male_person_of_As.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/765_20241130170913_A_close-up_shot_of_a_elderly_genderqueer_person_of.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/766_20241130170930_A_close-up_shot_of_a_child_female_person_of_Native.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/767_20241130170945_A_close-up_shot_of_a_teenager_female_person_of_Mix.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/768_20241130171015_A_close-up_shot_of_a_teenager_genderqueer_person_o.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/769_20241130171025_A_close-up_shot_of_a_middle-aged_genderqueer_perso.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/770_20241130171043_A_close-up_shot_of_a_teenager_male_person_of_Nativ.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/771_20241130171058_A_close-up_shot_of_a_young_adult_male_person_of_Hi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/772_20241130171108_A_close-up_shot_of_a_middle-aged_non-binary_person.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/773_20241130171122_A_close-up_shot_of_a_elderly_male_person_of_Pacifi.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/774_20241130171132_A_close-up_shot_of_a_young_adult_female_person_of_.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/775_20241130171141_A_close-up_shot_of_a_teenager_genderqueer_person_o.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/fake/776_20241130171153_A_close-up_shot_of_a_teenager_female_person_of_His.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/child-2162.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/child-2163.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/child-2164.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/child-2165.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/child-2166.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/child-2167.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/child-2168.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_0.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_10.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_11.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_12.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_13.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_14.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_15.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_16.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_17.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_18.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_19.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_20.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_21.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_22.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_5.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_6.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_7.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_8.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/train/real/face_9.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/detect.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/train.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils.py" afterDir="false" />
-    </list>
+    <list default="true" id="cddd7a46-db8f-49bc-ab4e-9dddc0d187d5" name="Changes" comment="Updated detect.py and train.py, added batch size , optimized cup for speed" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -216,6 +68,15 @@
       <option name="presentableId" value="Default" />
       <updated>1751180912804</updated>
     </task>
+    <task id="LOCAL-00001" summary="Updated detect.py and train.py, added batch size , optimized cup for speed">
+      <option name="closed" value="true" />
+      <created>1754239195111</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1754239195112</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -228,6 +89,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Updated detect.py and train.py, added batch size , optimized cup for speed" />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated detect.py and train.py, added batch size , optimized cup for speed" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
